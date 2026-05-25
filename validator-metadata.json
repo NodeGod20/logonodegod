@@ -7,14 +7,14 @@
   "client_version": "1.0.0",
   "icon": {
     "14x14": {
-      "@1x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
-      "@2x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
-      "@3x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg"
+      "@1x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/refs/heads/main/NodeGod20.jpeg",
+      "@2x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/refs/heads/main/NodeGod20.jpeg",
+      "@3x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/refs/heads/main/NodeGod20.jpeg"
     },
     "24x24": {
-      "@1x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
-      "@2x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
-      "@3x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg"
+      "@1x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/refs/heads/main/NodeGod20.jpeg",
+      "@2x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/refs/heads/main/NodeGod20.jpeg",
+      "@3x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/refs/heads/main/NodeGod20.jpeg"
     }
   }
 }
