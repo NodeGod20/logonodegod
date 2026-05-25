@@ -1,0 +1,20 @@
+{
+  "pub_key": "BLS_VER_KEY~ISI_PUBKEY_KAMU",
+  "name": "NodeGod20",
+  "description": "Reliable Validator Infrastructure & Validating Trust",
+  "company_name": "NodeGod20",
+  "company_website": "https://www.nodegod20.cloud/",
+  "client_version": "1.0.0",
+  "icon": {
+    "14x14": {
+      "@1x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
+      "@2x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
+      "@3x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg"
+    },
+    "24x24": {
+      "@1x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
+      "@2x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg",
+      "@3x": "https://raw.githubusercontent.com/NodeGod20/logonodegod/main/logo.jpeg"
+    }
+  }
+}
